@@ -28,3 +28,24 @@ from calculator import add
 result = add(2, 3)
 print(result)  # 5
 ```
+
+## 빼기 함수 예시
+
+`subtract(a, b)` 함수는 첫 번째 숫자에서 두 번째 숫자를 뺀 값을 돌려줍니다.
+
+예시:
+
+```python
+from calculator import subtract
+
+result = subtract(5, 3)
+print(result)  # 2
+```
+
+## 테스트 실행 방법
+
+코드를 바꾼 뒤에는 아래 명령으로 테스트를 실행합니다.
+
+```powershell
+python -m unittest
+```
